@@ -1,0 +1,22 @@
+{
+  "name": "chrome-extension-landing",
+  "version": "1.0.0",
+  "description": "Beautiful landing page for distributing Chrome extensions with Vercel hosting",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "vercel",
+    "landing-page",
+    "distribution"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/your-extension-site.git"
+  }
+}
